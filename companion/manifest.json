@@ -1,0 +1,28 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "datapath-fx4",
+	"name": "datapath-fx4",
+	"shortname": "Fx4",
+	"description": "Controls a Datapath Fx4 display wall controller",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-datapath-fx4.git",
+	"bugs": "https://github.com/bitfocus/companion-module-datapath-fx4/issues",
+	"maintainers": [
+		{
+			"name": "Joseph Adams",
+			"email": "josephdadams@gmail.com"
+		}
+	],
+	"runtime": {
+		"type": "node26",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": [],
+	"manufacturer": "Datapath",
+	"products": ["Fx4"],
+	"keywords": ["Display controller", "Video wall"]
+}
